@@ -5,237 +5,102 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HARMOL | Creative Portfolio</title>
-
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{
- background:#090909;color:#fff;
- font-family:Arial,sans-serif;
-}
-header{
- padding:24px 7%;display:flex;
- justify-content:space-between;align-items:center;
- border-bottom:1px solid #292929;
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#090909;color:#fff;font-family:Arial,sans-serif}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #252525}
 .logo{font-size:27px;font-weight:900;letter-spacing:3px}
 .logo span{color:#e32636}
-nav a{
- color:#ccc;text-decoration:none;
- margin-left:20px;font-size:13px;
-}
-.hero{
- padding:100px 7% 85px;
- background:linear-gradient(120deg,#171010,#090909 65%);
-}
-.tag{color:#e32636;letter-spacing:3px;font-size:12px}
-h1{font-size:clamp(42px,8vw,82px);margin:20px 0}
+nav a{color:#bbb;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{padding:105px 7%;background:linear-gradient(120deg,#241010,#090909 70%)}
+.tag{color:#e32636;letter-spacing:4px;font-size:12px}
+h1{font-size:clamp(45px,8vw,85px);margin:20px 0}
 h1 span{color:#e32636}
-.hero p{color:#aaa;max-width:520px;line-height:1.8}
+.hero p{color:#aaa;max-width:500px;line-height:1.8}
 .section{padding:65px 7%}
 .section h2{font-size:30px;margin-bottom:12px}
 .sub{color:#999;margin-bottom:30px}
-.grid{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
- gap:22px;
-}
-.card{
- background:#151515;border:1px solid #292929;
- border-radius:10px;overflow:hidden;
-}
-.card img{
- width:100%;aspect-ratio:16/9;
- object-fit:cover;display:block;background:#222;
-}
-.card-info{padding:16px}
-.card-info h3{margin-bottom:7px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+.card{background:#151515;border:1px solid #292929;border-radius:10px;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-5px);border-color:#e32636}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.card-info{padding:18px}
+.card-info h3{margin-bottom:8px}
 .card-info p{color:#999;font-size:13px}
-.video{
- width:100%;max-width:850px;
- display:block;margin:25px auto;
- border-radius:12px;background:#151515;
-}
-.upload{
- background:#151515;border:1px dashed #e32636;
- padding:25px;border-radius:10px;margin-bottom:30px;
-}
-input{max-width:100%;margin-top:15px;color:#fff}
-button{
- background:#e32636;color:#fff;border:0;
- padding:12px 20px;border-radius:5px;
- cursor:pointer;font-weight:bold;margin-top:15px;
-}
-button:hover{background:#b81727}
-footer{
- text-align:center;padding:35px;
- color:#888;border-top:1px solid #292929;
-}
+.video{width:100%;max-width:850px;display:block;margin:25px auto;border-radius:12px}
+.about{color:#aaa;line-height:1.9;max-width:650px}
+footer{text-align:center;padding:35px;color:#888;border-top:1px solid #292929}
 @media(max-width:600px){
- header{padding:20px 5%;flex-wrap:wrap;gap:15px}
- nav a{margin-left:10px;font-size:12px}
- .hero{padding:75px 6%}
- .section{padding:50px 6%}
+header{padding:20px 5%;flex-wrap:wrap;gap:15px}
+nav a{margin-left:10px;font-size:12px}
+.hero{padding:75px 6%}
+.section{padding:50px 6%}
 }
 </style>
 </head>
-
 <body>
 
 <header>
- <div class="logo">HAR<span>M</span>OL.</div>
- <nav>
-  <a href="#work">Work</a>
-  <a href="#showreel">Showreel</a>
-  <a href="#about">About</a>
- </nav>
+<div class="logo">HAR<span>M</span>OL.</div>
+<nav>
+<a href="#work">Work</a>
+<a href="#showreel">Showreel</a>
+<a href="#about">About</a>
+</nav>
 </header>
 
 <section class="hero">
- <div class="tag">CREATIVE PORTFOLIO</div>
- <h1>IMAGINATION.<br><span>CREATION.</span></h1>
- <p>
-  Visual storytelling through cinematic videos,
-  creative thumbnails and digital design.
- </p>
+<div class="tag">CREATIVE PORTFOLIO</div>
+<h1>IMAGINATION.<br><span>CREATION.</span></h1>
+<p>Visual storytelling through cinematic videos, creative thumbnails and digital design.</p>
 </section>
 
 <section class="section" id="showreel">
- <h2>My Showreel</h2>
- <p class="sub">A glimpse of my creative work.</p>
-
- <video class="video" controls playsinline preload="metadata">
-  <source src="YouCut_20261231_205647387.mp4" type="video/mp4">
-  Your browser does not support video.
- </video>
+<h2>My Showreel</h2>
+<p class="sub">A glimpse of my creative work.</p>
+<video class="video" controls playsinline preload="metadata">
+<source src="YouCut_20261231_205647387.mp4" type="video/mp4">
+Your browser does not support video.
+</video>
 </section>
 
 <section class="section" id="work">
- <h2>My Creative Work</h2>
- <p class="sub">Explore my thumbnail designs.</p>
+<h2>My Creative Work</h2>
+<p class="sub">Selected thumbnail designs and creative projects.</p>
 
- <div class="grid" id="gallery">
-  <div class="card">
-   <img src="" alt="Documentary thumbnail"
-   onerror="this.style.display='none'">
-   <div class="card-info">
-    <h3>Documentary</h3>
-    <p>Egypt documentary thumbnail</p>
-   </div>
-  </div>
+<div class="grid">
 
-  <div class="card">
-   <img src="" alt="Horror thumbnail"
-   onerror="this.style.display='none'">
-   <div class="card-info">
-    <h3>Horror</h3>
-    <p>Horror thumbnail design</p>
-   </div>
-  </div>
- </div>
-</section>
+<div class="card">
+<img src="file_00000000baa89211baeb9894bb8bbf94.png" alt="Egypt documentary thumbnail">
+<div class="card-info">
+<h3>Egypt Documentary</h3>
+<p>Documentary Thumbnail Design</p>
+</div>
+</div>
 
-<section class="section" id="upload">
- <h2>Thumbnail Studio</h2>
- <p class="sub">Add your creative work to the gallery.</p>
+<div class="card">
+<img src="file_0000000001a49211a6f0e3b5262fe73f.png" alt="Horror thumbnail">
+<div class="card-info">
+<h3>Horror</h3>
+<p>Horror Thumbnail Design</p>
+</div>
+</div>
 
- <div class="upload">
-  <h3>Upload New Thumbnail</h3>
-  <input type="file" id="imageInput"
-   accept="image/png,image/jpeg,image/webp" multiple>
-  <br>
-  <button onclick="uploadImages()">Add to Portfolio</button>
-  <p id="message" style="color:#aaa;margin-top:12px;font-size:13px"></p>
- </div>
+</div>
 </section>
 
 <section class="section" id="about">
- <h2>About HARMOL</h2>
- <p class="sub">
-  Creating engaging visual experiences through
-  AI video production, cinematic storytelling
-  and thumbnail design.
- </p>
+<h2>About HARMOL</h2>
+<p class="about">
+I create engaging visual experiences through AI video production,
+cinematic storytelling, creative thumbnail design and digital content.
+My goal is to turn ideas into powerful visuals.
+</p>
 </section>
 
 <footer>
- © 2027 HARMOL PORTFOLIO | ALL RIGHTS RESERVED
+© 2027 HARMOL PORTFOLIO | ALL RIGHTS RESERVED
 </footer>
-
-<script>
-const gallery = document.getElementById("gallery");
-const input = document.getElementById("imageInput");
-const message = document.getElementById("message");
-
-function addCard(src,name){
- const card=document.createElement("div");
- card.className="card";
-
- const img=document.createElement("img");
- img.src=src;
- img.alt=name;
-
- const info=document.createElement("div");
- info.className="card-info";
-
- const heading=document.createElement("h3");
- heading.textContent=name;
-
- const desc=document.createElement("p");
- desc.textContent="Portfolio thumbnail";
-
- info.append(heading,desc);
- card.append(img,info);
- gallery.appendChild(card);
-}
-
-function loadSaved(){
- try{
-  const saved=JSON.parse(localStorage.getItem("harmolImages")||"[]");
-  saved.forEach(item=>addCard(item.src,item.name));
- }catch(e){}
-}
-
-function uploadImages(){
- const files=Array.from(input.files);
- if(!files.length){
-  message.textContent="Please select an image first.";
-  return;
- }
-
- const saved=JSON.parse(localStorage.getItem("harmolImages")||"[]");
-
- if(saved.length+files.length>10){
-  message.textContent="Maximum 10 uploaded thumbnails. Remove some first.";
-  return;
- }
-
- let completed=0;
-
- files.forEach(file=>{
-  if(!file.type.startsWith("image/"))return;
-
-  const reader=new FileReader();
-  reader.onload=function(e){
-   const item={src:e.target.result,name:file.name};
-   saved.push(item);
-   addCard(item.src,item.name);
-   completed++;
-
-   if(completed===files.length){
-    try{
-     localStorage.setItem("harmolImages",JSON.stringify(saved));
-     message.textContent="Images added successfully!";
-    }catch(err){
-     message.textContent="Storage full. Please use smaller images.";
-    }
-   }
-  };
-  reader.readAsDataURL(file);
- });
-
-}
-
-loadSaved();
-</script>
 
 </body>
 </html>
